@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-07",
+  "label": "12月7日（月）号",
+  "coverage": "12月3日〜6日",
+  "minutes": 5,
+  "points": [
+    "エディオン11月はエアコン好調で全店2.6%増、ただしPCは25.9%減と反動続く",
+    "Win11 24H2のHome/Proは更新停止、Win10も機器の16.9%が残るとの調査",
+    "MSがWin10継続者にCopilot+ PCへの買い替えを案内、OEM収入は27%減",
+    "インテル旧世代CPUにHT不具合、「修正予定なし」と報道"
+  ],
+  "items": [
+    {
+      "cat": "retail",
+      "headline": "エディオン11月、PC売上が約26%減",
+      "body": "エディオンの11月の月次売上は、全店で前年同月比2.6%増、既存店で1.9%増だった。けん引役はエアコンで24.5%増、冷蔵庫も3.1%増えた。一方でパソコンは25.9%減と大きく落ち込み、テレビ（2.6%減）や洗濯機（3.5%減）も前年を下回った。前年の11月はパソコンの買い替え需要で量販各社が好調だった時期で、その反動が続いている形だ。ヤマダやケーズ、ビックカメラなど他の大手の11月実績も近く出そろう見込み。",
+      "why": "年末商戦の入り口でもPCの前年割れが続き、量販店の売上の支えがエアコンなど他の商品に移っていることを示す。",
+      "rel": "量販店でのPC販売の勢いを測る材料。年末商戦の店頭施策や供給計画を考える参考になる。",
+      "src": "流通ニュース",
+      "url": "https://www.ryutsuu.biz/sales/s120444.html"
+    },
+    {
+      "cat": "biz",
+      "headline": "Win11 24H2のHome/Pro、更新停止後の対応が課題",
+      "body": "ビジネス+ITは12月6日、Windows 11 24H2のHome/Proエディションが10月13日（米国時間）でサポートを終え、セキュリティ更新が届かなくなった問題を解説した。同じ24H2でもEnterprise/Educationは2027年10月まで続くため、端末ごとの確認が必要になる。記事は先行例としてWindows 10を挙げ、調査会社Lansweeperの7月調査では、サポート終了後も機器全体の16.9%がWindows 10のまま残り、中小企業では21.4%と大企業の16.6%より高かったと紹介している。",
+      "why": "サポート切れのOSはセキュリティ監査やサイバー保険でも問題視されやすく、法人の端末更新の判断に直結する。",
+      "rel": "法人顧客のOS移行支援や、残るWindows 10機の買い替え提案を考える手がかりになる。",
+      "src": "ビジネス+IT",
+      "url": "https://www.sbbit.jp/article/cont1/189064"
+    },
+    {
+      "cat": "parts",
+      "headline": "MS、Win10継続者にCopilot+ PCを案内",
+      "body": "米Windows Latestは12月6日、11月の月例更新後のWindows 10機に、サポート終了を知らせる全画面の案内が出ると報じた。無料のWindows 11アップグレードを断ると、2027年10月まで使える延長セキュリティ更新（ESU）か、Copilot+ PC（AI処理用チップNPUを積み、メモリ16GB以上などを満たすPC）への買い替えを勧める画面が出るという。一方でマイクロソフトはメモリ高騰を背景に8GB機の使い勝手も訴えている。同社のWindows OEM収入は7〜9月期に前年比27%減った。",
+      "why": "OSを提供する側が買い替えを促す一方、メモリ高で16GB標準の維持は難しく、AI PCの線引きが揺れている。",
+      "rel": "残るWindows 10ユーザーの買い替え需要と、8GB・16GBモデルの品ぞろえの考え方に関わる。",
+      "src": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/12/06/just-buy-a-copilot-pc-microsoft-tells-windows-10-users-who-decline-windows-11-even-as-ram-prices-soar-and-it-pitches-cheap-8gb-laptops-to-everyone-else/"
+    },
+    {
+      "cat": "parts",
+      "headline": "インテル旧世代CPUにHT不具合、修正予定なし",
+      "body": "独Notebookcheckは12月4日、インテルが第12世代（Alder Lake）、第13・14世代（Raptor Lake、同Refresh）、Core Ultraシリーズ1（Meteor Lake）と一部のCore Ultra 200Uで、ハイパースレッディング（1つのコアで2つの処理を同時に進める機能）の不具合を文書で認めたと報じた。条件によっては、片方の処理がもう片方の命令の実行を遅らせることがあるという。インテルは「修正予定なし」としており、マザーボードのファームウェアで緩和できる可能性があるとされる。発生する頻度や影響の大きさは示されていない。",
+      "why": "現在も多く使われている世代のCPUが対象で、今後の追加情報しだいで性能や安定性の問題として広がる可能性がある。",
+      "rel": "該当世代のCPUを積むPCは多く、BIOS更新の案内や利用者からの問い合わせ対応に関わりうる。",
+      "src": "Notebookcheck",
+      "url": "https://notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html"
+    },
+    {
+      "cat": "maker",
+      "headline": "8型「GPD WIN Mini Ultra」、国内は2月発売",
+      "body": "天空は12月4日、中国GPDの8型ゲーミングノート「GPD WIN Mini Ultra」の国内正規版を2027年2月5日に発売すると発表し、予約を始めた。インテルの「Arc G3 Extreme」を積み、内蔵GPUはArc B390。メモリはLPDDR5X 32GB、SSDは1TBで、画面は1920×1200ドットの120Hzタッチ液晶。想定売価は税込31万8,000円。メモリが高騰する中でも、高価格帯の小型ゲーミング機の投入が続いている。",
+      "why": "携帯型ゲーミングPCは小さいながら単価の高い市場で、インテルの新しい内蔵GPUの採用例としても注目される。",
+      "rel": "小型・軽量ノートやゲーム用途の競合動向として、個人向けの商品企画を考える参考になる。",
+      "src": "GDM（Gazlog）",
+      "url": "https://www.gdm.or.jp/pressrelease/2026/1204/663297"
+    }
+  ],
+  "trend": {
+    "title": "今週の流れ：OSの節目と買い替えの谷間",
+    "body": "Windows 10特需の反動で量販店のPC販売は前年割れが続く一方、Windows 10や24H2のサポート切れ端末はなお残っています。マイクロソフトは買い替えを促しますが、メモリ高で価格と仕様（8GBか16GBか）の両立は難しく、需要の掘り起こし方が問われています。"
+  },
+  "calendar": [
+    { "when": "12/7（月）", "what": "Amazon ブラックフライデー最終日（23:59）", "cat": "retail" },
+    { "when": "12月上旬", "what": "ヤマダ・ケーズ・ビックカメラなど量販大手の11月月次売上の公表（例年の時期）", "cat": "retail" },
+    { "when": "12月上旬", "what": "dynabook M6 発売", "cat": "maker" },
+    { "when": "12/9（水）", "what": "Windows 月例セキュリティ更新（米国時間8日）／マウスコンピューター ブラックフライデーセール終了（10:59）", "cat": "parts" },
+    { "when": "12/10（木）", "what": "Steam Machine、エディオン15店で店頭販売開始", "cat": "retail" },
+    { "when": "12/11（金）", "what": "MSI、RTX Spark搭載ミニPC「EdgeMesa N AI+」のメモリ64GB/128GB構成を発売", "cat": "maker" },
+    { "when": "12/13（日）", "what": "富士通「FUREROUTE」代官山での一般公開 最終日", "cat": "fccl" },
+    { "when": "12/15（火）", "what": "米HP、PC値上げ（米国時間14日）／米レノボ、法人向け構成指定モデル値上げ（MCPC集計）", "cat": "maker" },
+    { "when": "12/16（水）", "what": "Windows 11のM365補助アプリ（People・Files・Calendar）利用停止", "cat": "parts" },
+    { "when": "12/18（金）", "what": "ビックカメラ池袋5店「100人に1人タダ!!キャンペーン」終了", "cat": "retail" },
+    { "when": "12/23（水）", "what": "FMV Store クリスマスセール終了（14時）", "cat": "fccl" }
+  ]
+}
